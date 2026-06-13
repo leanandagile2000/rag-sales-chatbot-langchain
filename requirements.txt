@@ -1,0 +1,8 @@
+langchain
+langchain-openai
+langchain-nebius
+langchain-pinecone
+langchain-cohere
+pinecone-client
+python-dotenv
+rank-bm25
